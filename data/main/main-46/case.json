@@ -1,0 +1,18 @@
+{
+  "context": "Each specimen was measured once under each assay condition A and B, in randomized order with no carryover. Unit identifies the specimen. Outcome is in fluorescence units. Estimate the mean within-specimen change B minus A.",
+  "design": "paired",
+  "sha256": "7b311cef28fadee753ca1685fdf967484fbd40c0a1fa0e364fae26a43a0f8c32",
+  "seed": 7032453482778859084,
+  "reference": {
+    "estimate": 3.381844444444445,
+    "lower": 2.558169512442792,
+    "upper": 4.205519376446098,
+    "se": 0.4007118149162628,
+    "df": 26,
+    "method": "paired_t",
+    "n_a": 27,
+    "n_b": 27
+  },
+  "population_effect": 3,
+  "stress": true
+}

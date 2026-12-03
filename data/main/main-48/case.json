@@ -1,0 +1,18 @@
+{
+  "context": "Individual plants were randomly allocated to control A or treatment B. Each row is a technical reading of the same outcome in fluorescence units. Unit identifies a plant. Readings within a plant have equal precision and any difference in their number is due to measurement logistics unrelated to outcomes. Estimate the difference B minus A in mean plant outcome, giving each plant equal weight.",
+  "design": "independent",
+  "sha256": "fa69275eea60d99798cf2d996b01fee4a48715936e95778124102d89094cf5ee",
+  "seed": 3889547210198694466,
+  "reference": {
+    "estimate": 0.8103374999999993,
+    "lower": -1.3874063359455806,
+    "upper": 3.008081335945579,
+    "se": 1.0855427926780212,
+    "df": 37.906855990666,
+    "method": "welch_t",
+    "n_a": 20,
+    "n_b": 20
+  },
+  "population_effect": 1.5,
+  "stress": false
+}

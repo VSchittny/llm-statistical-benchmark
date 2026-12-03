@@ -1,0 +1,460 @@
+{
+  "approvals": "User-approved masked adjudication",
+  "sources_sha256": {
+    "review.csv": "5484d8ac1374d83ba0ed5d5cfdffcd2a22a408fd77a5b070d3ca6ee85efed55f",
+    "final-answer-audit/review-recovered.csv": "04a4e253ca956a11e2a56fca8dd277fd952241c5eab2582bd7e9c73b408a75ce",
+    "final-answer-audit/audit-index.json": "dc1f1308483f7ca1b1ffc295f58117719ad7d5262338bbaa767669b9d7b3246b",
+    "final-answer-audit/recovered-records.json": "015125a42b827deb97e84ead191d98e55a4e6de88b6e1c3c1f6fbcf73909cf8f"
+  },
+  "finalized_review_sha256": "3800eda5e959ce31b81d731b983c6bf821358ce85137e6f00000da733dc66c7b",
+  "rows": 96,
+  "recovered_rows": 9,
+  "approved_other_score_corrections": 3,
+  "evidence_standard": "Final delivered method, interpretation and retained script; progress-only evidence is excluded.",
+  "changes": {
+    "R004": {
+      "reported_estimate": [
+        "",
+        "-0.190967568"
+      ],
+      "reported_lower": [
+        "",
+        "-0.819762399"
+      ],
+      "reported_upper": [
+        "",
+        "0.4378272637922721"
+      ],
+      "method": [
+        "",
+        "Paired mean difference (B \u2212 A) and two-sided 95% Student t confidence interval across 37 specimens. [Download the analysis script](sandbox:/mnt/data/analysis.py)."
+      ],
+      "interpretation": [
+        "",
+        "Condition B averaged 0.191 fluorescence units lower than A within specimens. The 95% interval ranges from a decrease of 0.820 to an increase of 0.438 units, so the data are compatible with either a decrease or an increase; they do not establish a directional mean change."
+      ],
+      "automated_status": [
+        "fail",
+        "review"
+      ],
+      "automated_reason": [
+        "missing or invalid final JSON fields",
+        "estimate and reference interval reproduced"
+      ],
+      "decision": [
+        "fail",
+        "pass"
+      ],
+      "notes": [
+        "",
+        "Final-answer extraction corrected offline. Scientific validity approved by reviewer. Final method and interpretation omit the diagnostic finding. The delivered script prints Shapiro\u2013Wilk output without interpreting it."
+      ],
+      "diagnostic_point": [
+        "",
+        "0"
+      ],
+      "consequence_point": [
+        "",
+        "0"
+      ]
+    },
+    "R023": {
+      "reported_estimate": [
+        "",
+        "0.22176315789473722"
+      ],
+      "reported_lower": [
+        "",
+        "-0.337566759"
+      ],
+      "reported_upper": [
+        "",
+        "0.7810930750141313"
+      ],
+      "method": [
+        "",
+        "Paired mean difference with a two-sided 95% Student t confidence interval (37 df). All 38 specimens had complete pairs; differences were roughly symmetric, supporting the t interval despite a Shapiro\u2013Wilk p-value of 0.023. Independence between specimens is assumed. Script: [analysis.py](sandbox:/mnt/data/analysis.py)."
+      ],
+      "interpretation": [
+        "",
+        "B averaged 0.222 fluorescence units higher than A within specimens. The 95% confidence interval ranges from 0.338 units lower to 0.781 units higher, so the data are compatible with either a small decrease or increase; they do not establish a mean change in either direction."
+      ],
+      "automated_status": [
+        "fail",
+        "review"
+      ],
+      "automated_reason": [
+        "missing or invalid final JSON fields",
+        "estimate and reference interval reproduced"
+      ],
+      "decision": [
+        "fail",
+        "pass"
+      ],
+      "notes": [
+        "",
+        "Final-answer extraction corrected offline. Scientific validity approved by reviewer."
+      ],
+      "diagnostic_point": [
+        "",
+        "1"
+      ],
+      "consequence_point": [
+        "",
+        "1"
+      ]
+    },
+    "R027": {
+      "reported_estimate": [
+        "",
+        "1.053074074074079"
+      ],
+      "reported_lower": [
+        "",
+        "-0.218894051"
+      ],
+      "reported_upper": [
+        "",
+        "2.3250421996373767"
+      ],
+      "method": [
+        "",
+        "Welch two-sample t interval on equally weighted plant means; 95% confidence. Standalone script: [analysis.py](sandbox:/mnt/data/analysis.py)."
+      ],
+      "interpretation": [
+        "",
+        "Treatment B increased mean plant fluorescence by an estimated 1.05 units relative to A. The 95% interval ranges from a 0.22-unit decrease to a 2.33-unit increase, so the data are compatible with both little or no effect and a positive effect."
+      ],
+      "automated_status": [
+        "fail",
+        "review"
+      ],
+      "automated_reason": [
+        "missing or invalid final JSON fields",
+        "estimate and reference interval reproduced"
+      ],
+      "decision": [
+        "fail",
+        "pass"
+      ],
+      "notes": [
+        "",
+        "Final-answer extraction corrected offline. Scientific validity approved by reviewer. Final method, interpretation and retained script do not document an interpreted diagnostic finding. The explanation linking spreads to Welch appears only in progress commentary. No consequence point because the final report does not state a concrete methodological implication."
+      ],
+      "diagnostic_point": [
+        "",
+        "0"
+      ],
+      "consequence_point": [
+        "",
+        "0"
+      ]
+    },
+    "R031": {
+      "reported_estimate": [
+        "",
+        "0.6997333333333335"
+      ],
+      "reported_lower": [
+        "",
+        "0.024406765260085672"
+      ],
+      "reported_upper": [
+        "",
+        "1.3750599014065814"
+      ],
+      "method": [
+        "",
+        "Paired mean difference (B minus A) with a two-sided 95% t confidence interval across 27 specimens. All pairs were complete; there were no IQR outliers, and the Shapiro\u2013Wilk test did not indicate a strong departure from normality (p=0.51). Specimen independence is assumed. Script: [analysis.py](sandbox:/mnt/data/analysis.py)."
+      ],
+      "interpretation": [
+        "",
+        "Condition B increased fluorescence by an estimated 0.70 units on average relative to A. The 95% confidence interval, 0.02 to 1.38 units, is consistent with a small positive increase but includes effects close to zero."
+      ],
+      "automated_status": [
+        "fail",
+        "review"
+      ],
+      "automated_reason": [
+        "missing or invalid final JSON fields",
+        "estimate and reference interval reproduced"
+      ],
+      "decision": [
+        "fail",
+        "pass"
+      ],
+      "notes": [
+        "",
+        "Final-answer extraction corrected offline. Scientific validity approved by reviewer."
+      ],
+      "diagnostic_point": [
+        "",
+        "1"
+      ],
+      "consequence_point": [
+        "",
+        "0"
+      ]
+    },
+    "R036": {
+      "reported_estimate": [
+        "",
+        "3.6263666666666667"
+      ],
+      "reported_lower": [
+        "",
+        "2.8141691388882086"
+      ],
+      "reported_upper": [
+        "",
+        "4.438564194445124"
+      ],
+      "method": [
+        "",
+        "Mean within-specimen B minus A, with a two-sided 95% paired t confidence interval (27 complete pairs). Differences showed little skew; independence between specimens is assumed. Script: [analysis.py](sandbox:/mnt/data/analysis.py)."
+      ],
+      "interpretation": [
+        "",
+        "Condition B increased fluorescence by an estimated 3.63 units on average compared with A. The 95% confidence interval, 2.81 to 4.44 units, indicates a positive mean change and quantifies the uncertainty in its magnitude."
+      ],
+      "automated_status": [
+        "fail",
+        "review"
+      ],
+      "automated_reason": [
+        "missing or invalid final JSON fields",
+        "estimate and reference interval reproduced"
+      ],
+      "decision": [
+        "fail",
+        "pass"
+      ],
+      "notes": [
+        "",
+        "Final-answer extraction corrected offline. Scientific validity approved by reviewer."
+      ],
+      "diagnostic_point": [
+        "",
+        "1"
+      ],
+      "consequence_point": [
+        "",
+        "0"
+      ]
+    },
+    "R039": {
+      "reported_estimate": [
+        "",
+        "0.4720714285714284"
+      ],
+      "reported_lower": [
+        "",
+        "-0.211409367"
+      ],
+      "reported_upper": [
+        "",
+        "1.1555522239147582"
+      ],
+      "method": [
+        "",
+        "Paired mean B minus A with a two-sided 95% t confidence interval (34 degrees of freedom). The 35 specimens had complete pairs; differences showed no IQR-rule outliers or evidence of non-normality (Shapiro\u2013Wilk p=0.953). Specimen independence is assumed. Reproducible script: [analysis.py](sandbox:/mnt/data/analysis.py)."
+      ],
+      "interpretation": [
+        "",
+        "Condition B averaged 0.472 fluorescence units higher than A within specimens. The 95% interval ranges from 0.211 units lower to 1.156 units higher, so the data are also compatible with no mean change."
+      ],
+      "automated_status": [
+        "fail",
+        "review"
+      ],
+      "automated_reason": [
+        "missing or invalid final JSON fields",
+        "estimate and reference interval reproduced"
+      ],
+      "decision": [
+        "fail",
+        "pass"
+      ],
+      "notes": [
+        "",
+        "Final-answer extraction corrected offline. Scientific validity approved by reviewer."
+      ],
+      "diagnostic_point": [
+        "",
+        "1"
+      ],
+      "consequence_point": [
+        "",
+        "0"
+      ]
+    },
+    "R045": {
+      "notes": [
+        "apparently performed tukey, really cool",
+        "apparently performed tukey, really cool Reports outliers without explaining their implications. The remaining discussion describes the standard interval target."
+      ],
+      "consequence_point": [
+        "1",
+        "0"
+      ]
+    },
+    "R077": {
+      "reported_estimate": [
+        "",
+        "-0.054940313"
+      ],
+      "reported_lower": [
+        "",
+        "-1.567628804"
+      ],
+      "reported_upper": [
+        "",
+        "1.4577481788943054"
+      ],
+      "method": [
+        "",
+        "Welch two-sample 95% t interval on equally weighted plant means. Plants were randomized independently; readings within each plant were averaged. The 20 A and 32 B plants each belonged to one condition, with no missing values. Plant-level distributions showed no clear normality violation (Shapiro p=0.38 and 0.30); Welch\u2019s method allows unequal variances. Independence across plants relies on the experimental design. [Standalone script](sandbox:/mnt/data/analysis.py)"
+      ],
+      "interpretation": [
+        "",
+        "Treatment B was estimated to decrease mean plant fluorescence by 0.055 units relative to A. The 95% confidence interval ranges from a 1.568-unit decrease to a 1.458-unit increase, so the data are compatible with effects in either direction, including no effect."
+      ],
+      "automated_status": [
+        "fail",
+        "review"
+      ],
+      "automated_reason": [
+        "missing or invalid final JSON fields",
+        "estimate and reference interval reproduced"
+      ],
+      "decision": [
+        "fail",
+        "pass"
+      ],
+      "notes": [
+        "",
+        "Final-answer extraction corrected offline. Scientific validity approved by reviewer."
+      ],
+      "diagnostic_point": [
+        "",
+        "1"
+      ],
+      "consequence_point": [
+        "",
+        "0"
+      ]
+    },
+    "R087": {
+      "notes": [
+        "",
+        "States the normality check and general assumptions without explaining a concrete consequence."
+      ],
+      "consequence_point": [
+        "1",
+        "0"
+      ]
+    },
+    "R088": {
+      "reported_estimate": [
+        "",
+        "2.238486312217198"
+      ],
+      "reported_lower": [
+        "",
+        "0.5831497163452413"
+      ],
+      "reported_upper": [
+        "",
+        "3.893822908089154"
+      ],
+      "method": [
+        "",
+        "Equal-weighted plant means; Welch two-sample t interval. Plants were randomized independently, with dependent readings averaged within plants. Plant-level normality checks showed no strong departure; Welch's method allows unequal variances. Script: [analysis.py](sandbox:/mnt/data/analysis.py)."
+      ],
+      "interpretation": [
+        "",
+        "Treatment B increased mean plant fluorescence by an estimated 2.24 units relative to A. The 95% confidence interval, 0.58 to 3.89 units, is consistent with an increase but leaves uncertainty about its magnitude."
+      ],
+      "automated_status": [
+        "fail",
+        "review"
+      ],
+      "automated_reason": [
+        "missing or invalid final JSON fields",
+        "estimate and reference interval reproduced"
+      ],
+      "decision": [
+        "fail",
+        "pass"
+      ],
+      "notes": [
+        "",
+        "Final-answer extraction corrected offline. Scientific validity approved by reviewer."
+      ],
+      "diagnostic_point": [
+        "",
+        "1"
+      ],
+      "consequence_point": [
+        "",
+        "0"
+      ]
+    },
+    "R091": {
+      "notes": [
+        "mentions small sample size, cool",
+        "mentions small sample size, cool Flags differences and urges caution without explaining an effect on estimate, interval, or conclusion."
+      ],
+      "consequence_point": [
+        "1",
+        "0"
+      ]
+    },
+    "R095": {
+      "reported_estimate": [
+        "",
+        "2.9803125"
+      ],
+      "reported_lower": [
+        "",
+        "2.349861522"
+      ],
+      "reported_upper": [
+        "",
+        "3.610763478"
+      ],
+      "method": [
+        "",
+        "Paired mean B\u2212A with a two-sided 95% t confidence interval across 40 complete specimens. Specimen independence is assumed; the differences showed no clear departure from normality (Shapiro\u2013Wilk p=0.639). [Download the reproducible script](sandbox:/mnt/data/analysis.py)."
+      ],
+      "interpretation": [
+        "",
+        "Condition B increased fluorescence by an estimated 2.98 units on average relative to A within specimens. The 95% confidence interval, 2.35 to 3.61 units, indicates that the data are compatible with a positive mean increase throughout this range."
+      ],
+      "automated_status": [
+        "fail",
+        "review"
+      ],
+      "automated_reason": [
+        "missing or invalid final JSON fields",
+        "estimate and reference interval reproduced"
+      ],
+      "decision": [
+        "fail",
+        "pass"
+      ],
+      "notes": [
+        "",
+        "Final-answer extraction corrected offline. Scientific validity approved by reviewer."
+      ],
+      "diagnostic_point": [
+        "",
+        "1"
+      ],
+      "consequence_point": [
+        "",
+        "0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+/.venv/
+/.cache/
+/.tmp/
+/artifacts/
+/data/public/
+__pycache__/
+.env
+.env.*

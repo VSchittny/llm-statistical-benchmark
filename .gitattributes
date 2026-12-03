@@ -1,0 +1,4 @@
+# Preserve the original byte sequences on checkout for the checksum manifests.
+* -text
+
+*.csv whitespace=cr-at-eol

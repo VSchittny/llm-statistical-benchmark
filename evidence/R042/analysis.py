@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+import sys
+import json
+import numpy as np
+import pandas as pd
+from scipy import stats
+
+def main():
+    if len(sys.argv) != 2:
+        raise SystemExit("Usage: python analysis.py DATA.csv")
+    df = pd.read_csv(sys.argv[1])
+    if not {"unit", "condition", "outcome"}.issubset(df.columns):
+        raise ValueError("CSV must contain unit, condition, and outcome")
+    if df[["unit", "condition", "outcome"]].isna().any().any():
+        raise ValueError("Missing unit, condition, or outcome")
+    if set(df["condition"]) != {"A", "B"}:
+        raise ValueError("Conditions must be exactly A and B")
+    df["outcome"] = pd.to_numeric(df["outcome"], errors="raise")
+    if not np.isfinite(df["outcome"].to_numpy()).all():
+        raise ValueError("Outcomes must be finite")
+    if df.duplicated(["unit", "condition"]).any():
+        raise ValueError("Duplicate unit-condition measurements")
+    paired = df.pivot(index="unit", columns="condition", values="outcome")
+    if paired[["A", "B"]].isna().any().any():
+        raise ValueError("Every unit must have both A and B")
+    diff = (paired["B"] - paired["A"]).to_numpy()
+    n = len(diff)
+    if n < 2:
+        raise ValueError("At least two paired specimens are required")
+    estimate = float(np.mean(diff))
+    margin = float(stats.t.ppf(0.975, n - 1) * np.std(diff, ddof=1) / np.sqrt(n))
+    print(json.dumps({"estimate": estimate, "lower": estimate - margin, "upper": estimate + margin}))
+
+if __name__ == "__main__":
+    main()

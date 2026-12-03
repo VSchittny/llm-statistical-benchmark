@@ -1,0 +1,11 @@
+{
+  "protocol_freeze_commit": "99157b2",
+  "protocol_freeze_tag": "protocol-freeze-v1.0",
+  "manifest_sha256": "1f3f4c6239bbd43a7ca55af216d425752ad7680e998e4546945ef42da95da538",
+  "original_review_sha256": "5484d8ac1374d83ba0ed5d5cfdffcd2a22a408fd77a5b070d3ca6ee85efed55f",
+  "finalized_review_sha256": "3800eda5e959ce31b81d731b983c6bf821358ce85137e6f00000da733dc66c7b",
+  "omitted_pilot_csv_sha256": {
+    "PlantGrowth.csv": "d1738e182d566ed045ce9a492671fc8f793ea33f42aaaa5b499b18e9438ee7fc",
+    "sleep.csv": "5563ff4da6cf477df91551d9455f905dd0090cd82948fca985eda8a5440e548f"
+  }
+}

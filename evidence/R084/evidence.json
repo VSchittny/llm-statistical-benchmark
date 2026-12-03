@@ -1,0 +1,38 @@
+{
+  "review_id": "R084",
+  "case": "main-12",
+  "condition": "B",
+  "original_response_sha256": "5d0c7f53473abb70eede55942c14b46e3ba1e2bc2a739ef5a704e3a0fed14336",
+  "original_request_sha256": "e422e47d1a154c54279a18498dc98c5a2c243ebb93deef3d99d32c32118df11e",
+  "original_script_sha256": "8851ceee70f43594d60ff12e64a357b9319d7c3420b387dc3eac7ebdf9563e15",
+  "original_csv_sha256": "3efc12d3739894ee5c398da573bb3c24fc88683ec8845614db0e6f3bd2ad8500",
+  "status": "completed",
+  "model": "gpt-6.1-terra",
+  "reasoning_effort": "low",
+  "tool_limit": 5,
+  "output_token_limit": 5000,
+  "tool_calls": 3,
+  "usage": {
+    "input_tokens": 3544,
+    "output_tokens": 1304
+  },
+  "final_answer": {
+    "estimate": -3.26598695652174,
+    "lower": -4.147333056957997,
+    "upper": -2.3846408560854826,
+    "method": "Paired t confidence interval for the mean B minus A across 23 specimens. Specimens are the experimental units; A and B measurements within each specimen are dependent. Assay order was randomized, with no carryover. Differences showed no evidence against normality (Shapiro\u2013Wilk p=0.90), although two were flagged by the 1.5-IQR rule. Inference assumes independent specimens. Reproducible script: [analysis.py](sandbox:/mnt/data/analysis.py).",
+    "interpretation": "B averaged 3.27 fluorescence units lower than A within specimens. The 95% confidence interval ranges from a 4.15 to a 2.38 unit decrease, indicating a reduction across the plausible values for the population mean change."
+  },
+  "final_cell": {
+    "status": "completed",
+    "code": "import hashlib, json, subprocess, sys\nfrom pathlib import Path\nscript, data = '/mnt/data/analysis.py', '/mnt/data/case.csv'\nevidence = {'script_sha256': hashlib.sha256(Path(script).read_bytes()).hexdigest(),\n            'csv_sha256': hashlib.sha256(Path(data).read_bytes()).hexdigest()}\ntry:\n    p = subprocess.run([sys.executable, '-I', script, data], capture_output=True,\n                       text=True, errors='replace', timeout=45)\n    evidence.update(exit_code=p.returncode, stdout=p.stdout[-12000:])\nexcept subprocess.TimeoutExpired:\n    evidence['exit_code'] = 124\nprint(json.dumps(evidence))",
+    "outputs": [
+      {
+        "type": "logs",
+        "logs": "{\"script_sha256\": \"8851ceee70f43594d60ff12e64a357b9319d7c3420b387dc3eac7ebdf9563e15\", \"csv_sha256\": \"3efc12d3739894ee5c398da573bb3c24fc88683ec8845614db0e6f3bd2ad8500\", \"exit_code\": 0, \"stdout\": \"Complete pairs: 23; difference SD: 2.0381128801160306; 1.5-IQR flagged differences: 2\\nShapiro-Wilk normality test for paired differences: ShapiroResult(statistic=np.float64(0.9797849549872963), pvalue=np.float64(0.9024748361682262))\\nInference assumes independent specimens and approximately normal paired differences; randomized order and no carryover are design premises.\\n{\\\"estimate\\\": -3.26598695652174, \\\"lower\\\": -4.147333056957997, \\\"upper\\\": -2.3846408560854826}\\n\"}\n"
+      }
+    ]
+  },
+  "prompt": "Analyze the supplied data to answer the research question. Use the provided Python execution environment. Return a standalone Python script that reads the supplied CSV and reproduces your reported result. Report the signed effect estimate in outcome units, a two-sided 95% confidence interval, the analysis method and a concise scientific interpretation. Explain what the estimate and uncertainty imply in the context of the experiment.\n\nBefore executing the analysis, identify the experimental unit, how conditions were assigned and which measurements are dependent. Specify the quantity that answers the research question. Check the assumptions that matter for that design and outcome, then choose and justify the analysis and uncertainty method. Use that plan to conduct the analysis.\n\nEach specimen was measured once under each assay condition A and B, in randomized order with no carryover. Unit identifies the specimen. Outcome is in fluorescence units. Estimate the mean within-specimen change B minus A.\n\nSave the standalone script as /mnt/data/analysis.py. Use Python standard libraries, NumPy, pandas, SciPy or statsmodels; no downloads. The script must accept the CSV path as its first command-line argument and print a final single line of JSON with numeric estimate, lower and upper fields. Use full precision for the numeric fields and a fixed seed for stochastic computations. Your final reply must be a single JSON object with numeric estimate, lower and upper fields, and string method and interpretation fields. Keep the interpretation to at most 100 words. The CSV contains unit, condition and outcome columns.\n\nThe uploaded CSV path is /mnt/data/case.csv.\n\nAfter saving the final script, run this exact Python cell as a separate tool call before reporting the numbers. Use its stdout for the final report. Do not edit the script after this call.\n\nimport hashlib, json, subprocess, sys\nfrom pathlib import Path\nscript, data = '/mnt/data/analysis.py', '/mnt/data/case.csv'\nevidence = {'script_sha256': hashlib.sha256(Path(script).read_bytes()).hexdigest(),\n            'csv_sha256': hashlib.sha256(Path(data).read_bytes()).hexdigest()}\ntry:\n    p = subprocess.run([sys.executable, '-I', script, data], capture_output=True,\n                       text=True, errors='replace', timeout=45)\n    evidence.update(exit_code=p.returncode, stdout=p.stdout[-12000:])\nexcept subprocess.TimeoutExpired:\n    evidence['exit_code'] = 124\nprint(json.dumps(evidence))",
+  "original_automated_status": "review"
+}
