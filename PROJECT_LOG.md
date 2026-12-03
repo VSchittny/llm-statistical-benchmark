@@ -105,3 +105,8 @@
 - Added a vector comparison using excerpts from the frozen shared prompt, structured checklist and paired case. Improved plot labels and added descriptive thoroughness component counts calculated from the finalized review. Diagnostics were documented in 46 structured and zero minimal analyses, and consequences in eight structured and zero minimal analyses.
 - Expanded the practical discussion of the validity ceiling, documented reasoning, and infrastructure misclassification. The manuscript describes deliberate AI delegation and the author's scientific oversight. The 57-minute active review measurement remains in this log.
 - Verified the unchanged primary and exploratory paired results, prompt excerpts, figures, and final two-page PDF. Rendered and visually inspected both pages. No experimental analyses were rerun and no API requests were made.
+
+## Public submission package
+
+- The author approved MIT for original code, CC0 1.0 for synthetic input datasets and CC BY 4.0 for original scientific text and figures. The public reuse notice gives attribution and retains third-party exclusions.
+- Added the public GitHub URL to the manuscript and README. The manuscript revision adds only the code and data availability statement. The final public commit identity uses the author's GitHub-provided noreply address. The private project history, freeze and original records are preserved.

@@ -31,4 +31,6 @@ Automation also shaped what appeared to be a model failure. The controller initi
 
 **AI collaboration.** I deliberately delegated technical and writing work to explore how autonomously an agent could support research. Codex contributed to planning, implementation, validation, execution infrastructure, statistical evaluation, figures and writing. ChatGPT supported methodological discussion and adjudication. I guided the study, evaluated alternatives, approved methods, reviewed the analyses, resolved uncertainties and retain scientific responsibility.
 
+**Code and data availability.** https://github.com/VSchittny/llm-statistical-benchmark
+
 ! [1] Newcombe RG. Improved confidence intervals for the difference between binomial proportions based on paired data. Statistics in Medicine. 1998, 17(22), 2635–2650.

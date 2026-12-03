@@ -1,7 +1,7 @@
 # Does structured prompting improve autonomous statistical analysis?
 
 **Valentin Schittny · University of Basel · Understanding Large Language Models · 2026**
-Developed in collaboration with OpenAI Codex and ChatGPT for a Transferable Skills Assignment.
+Developed in collaboration with OpenAI Codex and ChatGPT for a Transferable Skills Assignment. [Repository](https://github.com/VSchittny/llm-statistical-benchmark)
 
 A model can produce plausible numbers while ignoring paired measurements or treating technical repeats as independent. This project asks whether an explicit methodological checklist improves autonomous statistical analysis on experimental life-science data, and whether it helps scientists understand how the model reached its conclusions.
 
@@ -63,4 +63,4 @@ A repeated experiment requires new scientific review. The recorded model identif
 | [data/](data/), [evidence/](evidence/), [provenance/](provenance/) | Synthetic main cases, final review, audit excerpts and adjudication |
 | [reporting/](reporting/), [project log](PROJECT_LOG.md) | Reproducible analysis, figures, editable manuscript and development record |
 
-Original project code is licensed under [MIT](LICENSE). See [reuse and third-party materials](REUSE.md) for the scope and proposed data and manuscript terms.
+Original project code is licensed under [MIT](LICENSE), synthetic input datasets under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), and original scientific text and figures under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [reuse and attribution](REUSE.md) for the scope and third-party exclusions.

@@ -5,7 +5,7 @@ import math
 import pymupdf as pdf
 
 from .analyze import OUT, analyze
-from .render import substitutions
+from .render import REPOSITORY, substitutions
 from .plot import prompt_excerpts
 from benchmark.run import BRIEF, CHECKLIST
 
@@ -41,6 +41,8 @@ def main():
         assert "Shared by both conditions" in prompt_text
     with pdf.open(OUT / "submission.pdf") as doc:
         assert doc.page_count == 2
+        assert doc[0].get_links() == []
+        assert [link["uri"] for link in doc[1].get_links()] == [REPOSITORY]
         manuscript = " ".join(" ".join(p.get_text().split()) for p in doc)
         assert doc.metadata["author"] == "Valentin Schittny"
         assert doc.metadata["title"] == (
@@ -59,6 +61,7 @@ def main():
             f'({numbers["ind_n"]} and {numbers["paired_n"]} realized)',
             f'flagged {numbers["recovered"]} valid responses',
             "Developed in collaboration with OpenAI Codex and ChatGPT",
+            f"Code and data availability. {REPOSITORY}",
         ]
         for phrase in expected:
             assert phrase in manuscript, f"Expected report wording missing: {phrase}"

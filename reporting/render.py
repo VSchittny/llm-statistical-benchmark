@@ -11,6 +11,7 @@ from .plot import BLUE, INK, MUTED, label
 SOURCE = Path(__file__).with_name("manuscript.md")
 WIDTH, HEIGHT, MARGIN = 595, 842, 52
 COLUMN = WIDTH - 2 * MARGIN
+REPOSITORY = "https://github.com/VSchittny/llm-statistical-benchmark"
 NUMBER = re.compile(r"\{\{([a-z_]+)\}\}")
 
 
@@ -137,6 +138,11 @@ def render(summary, destination):
                     y += height + 3
                 else:
                     y = paragraph(page, line, y, justify=True)
+            if REPOSITORY in source:
+                areas = page.search_for(REPOSITORY)
+                if len(areas) != 1:
+                    raise ValueError("Repository URL must occupy one linkable line.")
+                page.insert_link({"kind": pdf.LINK_URI, "from": areas[0], "uri": REPOSITORY})
             page.draw_line((MARGIN, HEIGHT-52), (WIDTH-MARGIN, HEIGHT-52), color=(0.83, 0.86, 0.88), width=0.6)
             label(page, MARGIN, HEIGHT-36, "Understanding Large Language Models", 8, color=MUTED)
             label(page, WIDTH-MARGIN-14, HEIGHT-36, f"{index}/2", 8, color=MUTED)

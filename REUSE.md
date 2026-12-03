@@ -1,7 +1,16 @@
-# Reuse and third-party material
+# Reuse and attribution
 
-- **Original project code and software usage documentation** are available under MIT. This includes the benchmark, generator, original reporting code, verification utilities, tests and README instructions.
-- **Synthetic datasets and derived research records.** Proposed public terms are CC0 1.0 for the synthetic main CSVs. Other evaluation and evidence artifacts are available for inspection and study reproduction. No broader license for them is granted by this draft.
-- **Scientific text and figures.** Proposed public terms are CC BY 4.0 for the author's report, figures, research protocol, reviewer guide and project log. The author will confirm the proposed non-code terms before publication.
-- **Optional public pilot data** are attributed and omitted from distribution. See [source and checksum information](provenance/PILOT-DATA.md).
-- **PyMuPDF** is a third-party rendering dependency acquired separately under its own [Artifex licensing terms](https://pymupdf.readthedocs.io/en/latest/about.html). Its wheel is excluded from the release.
+| Material | Terms | Scope |
+| --- | --- | --- |
+| Original project code and software usage documentation | [MIT](LICENSE) | Benchmark, dataset generator, reporting code, verification tools, tests and software usage instructions. Retain the copyright and license notice. |
+| Synthetic main datasets | [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) | The 48 generated input CSVs in `data/main/`. A citation is welcome for research provenance. |
+| Original scientific text and figures | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Manuscript and submitted PDF, figures, research protocol, reviewer guide, project log and original research prose in the README. This covers Valentin Schittny's original contributions. |
+
+Suggested attribution: Valentin Schittny (2026), *Structured prompting improves analytical thoroughness without changing observed statistical validity in an LLM benchmark*, University of Basel. Link to the [source repository](https://github.com/VSchittny/llm-statistical-benchmark) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and indicate any changes. The manuscript acknowledges collaboration with OpenAI Codex and ChatGPT.
+
+## Exclusions
+
+- The public pilot datasets are omitted. See [pilot sources and checksums](provenance/PILOT-DATA.md) for the original attribution and optional retrieval.
+- Third-party references and quotations retain their applicable terms. The repository's licenses apply to the author's original contributions.
+- Provider-generated responses, analysis scripts and tool evidence are included as research evidence for inspection and reproduction. The project grants no additional license to third-party material in those records.
+- PyMuPDF is acquired separately under its own [Artifex licensing terms](https://pymupdf.readthedocs.io/en/latest/about.html). Its wheel is excluded.
